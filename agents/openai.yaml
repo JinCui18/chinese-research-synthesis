@@ -1,0 +1,7 @@
+interface:
+  display_name: "中文调研综合写作"
+  short_description: "整合多篇中文调研与报道，生成可溯源的文章、报告及按需可视化"
+  default_prompt: "Use $chinese-research-synthesis to analyze these Chinese source materials and draft the selected deliverable; create a sourced Mermaid visualization only when requested and structurally appropriate."
+
+policy:
+  allow_implicit_invocation: true
